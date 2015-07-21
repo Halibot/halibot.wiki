@@ -1,5 +1,15 @@
 Agents communicate with other servers and translate that protocol into a generic format understandable by the Halibot core and modules.
 
+## Agent API
+
+The following are functions that can be implemented by an agent developer
+
+### `init()`
+
+### `deinit()`
+
+### `fromBase()`
+
 ## Message Format
 
 

@@ -17,6 +17,7 @@ Example:
 ```
 {
   "body": "richteer is not very smart man",
+  "type": "message",
   "author": "OstentatiousInsomniac",
   "context": {
       "agent": "sleek1",
